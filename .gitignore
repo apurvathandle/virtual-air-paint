@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+__MACOSX/
+
+# Downloaded models
+*.task
+models/
+
+# Experimental files
+skin_calib.json
+marker_calib.json
+hand_test.py
+
